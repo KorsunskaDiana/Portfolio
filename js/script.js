@@ -74,6 +74,7 @@ if (backToTop) {
     });
 }
 
+// Snowflake
 
 const catGallery = document.querySelector(".cat-gallery");
 
@@ -240,7 +241,7 @@ if (pawToggle && pawClear && pawLabel && pawCounter) {
     });
 }
 
-/*4*/
+//contact
 
 const contactForm = document.getElementById("contact-form");
 const contactPopup = document.getElementById("contact-popup");
